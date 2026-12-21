@@ -1,0 +1,2 @@
+# Gulyamova-Feruza
+davomat
